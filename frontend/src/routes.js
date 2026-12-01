@@ -4,4 +4,6 @@ export const ROUTES = {
   signIn: '/signin',
   onboarding: '/onboarding',
   dashboard: '/dashboard',
+  universities: '/universities',
+  counselor: '/counselor',
 };
