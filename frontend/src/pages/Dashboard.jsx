@@ -120,6 +120,7 @@ const Dashboard = () => {
 
   const handleNavSelect = (id, label) => {
     if (id === 'universities') { navigate(ROUTES.universities); return; }
+    if (id === 'ai-counselor') { navigate(ROUTES.counselor); return; }
     if (id !== 'home') announce(`${label} is coming soon`);
   };
 
