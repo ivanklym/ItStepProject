@@ -59,7 +59,7 @@ describe('App routing', () => {
     next()
     expect(screen.getByRole('heading', { name: 'Твої activities' })).toBeInTheDocument()
     next()
-    expect(screen.getByText('Побажання', { selector: 'h1' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Що для тебе важливо' })).toBeInTheDocument()
     next()
     expect(screen.getByRole('heading', { name: 'Твій профіль готовий' })).toBeInTheDocument()
   })
