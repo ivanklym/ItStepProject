@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { ROUTES } from '../routes';
 import { BellIcon } from '../components/Icons/Icons';
 import Brand from '../components/Brand/Brand';
@@ -101,6 +102,7 @@ const UNIVERSITIES = [
 ];
 
 const Dashboard = () => {
+  const navigate = useNavigate();
   const [filter, setFilter] = useState('All');
   const [showAll, setShowAll] = useState(false);
   const [savedIds, setSavedIds] = useState(
@@ -117,6 +119,10 @@ const Dashboard = () => {
   const announce = (message) => setNotice(message);
 
   const handleNavSelect = (id, label) => {
+    if (id === 'applications') {
+      navigate(ROUTES.applicationDetail);
+      return;
+    }
     if (id !== 'home') announce(`${label} is coming soon`);
   };
 

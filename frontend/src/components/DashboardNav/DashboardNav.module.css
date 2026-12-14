@@ -52,6 +52,30 @@
   white-space: nowrap;
 }
 
+.railItem {
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.28rem;
+  min-height: 3.5rem;
+  padding: 0.5rem 0.15rem;
+  font-size: 0.58rem;
+  font-weight: 500;
+  line-height: 1.15;
+  text-align: center;
+  border-radius: 0.7rem;
+}
+
+.railItem .label {
+  white-space: normal;
+}
+
+.railItem.itemActive::before {
+  top: 0.55rem;
+  bottom: 0.55rem;
+  left: -0.55rem;
+  width: 0.2rem;
+}
+
 .tabletItem {
   width: auto;
   min-height: 2.75rem;

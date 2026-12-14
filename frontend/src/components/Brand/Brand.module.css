@@ -42,6 +42,11 @@
   font-size: 1rem;
 }
 
+.markOnly {
+  justify-content: center;
+  width: 100%;
+}
+
 @media (max-width: 768px) {
   .compact .name {
     font-size: 0.95rem;

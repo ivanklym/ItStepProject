@@ -21,7 +21,7 @@ const DashboardNav = ({ iconSize = 20, onSelect, activeId = 'home', variant = 's
             type="button"
             className={`${styles.item} ${active ? styles.itemActive : ''} ${
               variant === 'tablet' ? styles.tabletItem : ''
-            }`.trim()}
+            } ${variant === 'rail' ? styles.railItem : ''}`.trim()}
             aria-current={active ? 'page' : undefined}
             onClick={() => onSelect?.(id, label)}
           >

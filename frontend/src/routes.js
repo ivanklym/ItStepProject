@@ -4,4 +4,5 @@ export const ROUTES = {
   signIn: '/signin',
   onboarding: '/onboarding',
   dashboard: '/dashboard',
+  applicationDetail: '/applications/lakeview',
 };

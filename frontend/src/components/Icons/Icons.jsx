@@ -60,6 +60,12 @@ export const UserIcon = ({ size = 20, ...props }) => (
   </Svg>
 );
 
+export const CheckIcon = ({ size = 20, ...props }) => (
+  <Svg size={size} strokeWidth={2.4} {...props}>
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </Svg>
+);
+
 export const BellIcon = ({ size = 20, ...props }) => (
   <Svg size={size} {...props}>
     <path d="M18 9.25a6 6 0 0 0-12 0c0 5.5-2.25 6.75-2.25 6.75h16.5S18 14.75 18 9.25Z" />
