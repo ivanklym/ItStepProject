@@ -1,0 +1,360 @@
+.uni-search-bar {
+  display: flex;
+  align-items: center;
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 6px 8px 6px 18px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.uni-search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: var(--text-dark);
+  background: transparent;
+  min-height: 44px;
+}
+
+.match-btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 0 20px;
+  min-height: 44px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.match-btn:hover {
+  background: var(--primary-hover);
+}
+
+/* Filter Chips (min 44x44px touch target) */
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.chip-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-dark);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.chip-btn.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* Split-View Layout */
+.uni-split-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.uni-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.uni-card {
+  background: var(--bg-card);
+  border-radius: 18px;
+  padding: 20px;
+  border: 2px solid transparent;
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.uni-card.selected {
+  border-color: var(--primary);
+}
+
+.uni-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.uni-info {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.uni-badge-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.uni-name {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.uni-location {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Touch Target >= 44x44px */
+.fav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #9ca3af;
+  transition: background 0.15s;
+}
+
+.fav-btn:hover {
+  background: #f3f4f6;
+}
+
+.fav-btn.is-fav {
+  color: #ef4444;
+}
+
+.uni-card-mid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 14px;
+}
+
+.chance-pill {
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.chance-pill.target {
+  background: #e0edff;
+  color: var(--primary);
+}
+
+.chance-pill.reach {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.match-ring-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.match-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.uni-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.stat-value {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Breakdown Panel ("Why match") */
+.breakdown-card {
+  background: var(--bg-card);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  position: sticky;
+  top: 24px;
+}
+
+.breakdown-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.breakdown-ring {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 4px solid #60a5fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.metric-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metric-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 32px;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.metric-bar-bg {
+  height: 7px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.metric-bar-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 999px;
+}
+
+.metric-score {
+  font-weight: 700;
+  text-align: right;
+}
+
+/* Touch Target >= 44x44px */
+.open-uni-btn {
+  width: 100%;
+  min-height: 48px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.open-uni-btn:hover {
+  background: var(--primary-hover);
+}
+
+.sheet-close-btn {
+  display: none;
+}
+
+/* Tablet Landscape (769px - 1024px) */
+@media (max-width: 1024px) {
+  .uni-split-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .metric-row {
+    grid-template-columns: 100px 1fr 28px;
+  }
+}
+
+/* Tablet Portrait & Mobile (<= 768px): Option B Bottom Sheet */
+@media (max-width: 768px) {
+  .uni-split-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sheet-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 40;
+  }
+
+  .breakdown-card {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    z-index: 50;
+    border-radius: 24px 24px 0 0;
+    max-height: 82vh;
+    overflow-y: auto;
+    overscroll-behavior: contain; /* Ізоляція скролу шторки від основного вікна */
+    -webkit-overflow-scrolling: touch;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15);
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+
+  .sheet-close-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    margin-left: auto;
+    border: none;
+    background: #f3f4f6;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+}
