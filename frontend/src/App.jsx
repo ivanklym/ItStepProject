@@ -1,25 +1,35 @@
 import React, { useState } from 'react';
+import Header from './Header/Header';
+import SignUp from './SignUp/SignUp';
 import UniversitiesPage from './pages/UniversitiesPage';
 import CounselorPage from './pages/CounselorPage';
 import ActivityPage from './pages/ActivityPage';
 
 export default function App() {
-  const [currentRoute, setCurrentRoute] = useState(
-    window.location.pathname || '/counselor'
-  );
+  const [route, setRoute] = useState(window.location.pathname || '/');
 
-  const handleNavigate = (path) => {
+  const go = (path) => {
     window.history.pushState({}, '', path);
-    setCurrentRoute(path);
+    setRoute(path);
   };
 
-  if (currentRoute === '/universities') {
-    return <UniversitiesPage onNavigate={handleNavigate} />;
-  }
+  if (route === '/universities') return <UniversitiesPage onNavigate={go} />;
+  if (route === '/counselor') return <CounselorPage onNavigate={go} />;
+  if (route === '/activity-analysis') return <ActivityPage onNavigate={go} />;
+  if (route === '/signup') return <SignUp />;
 
-  if (currentRoute === '/activity-analysis') {
-    return <ActivityPage onNavigate={handleNavigate} />;
-  }
-
-  return <CounselorPage onNavigate={handleNavigate} />;
+  return (
+    <div>
+      <Header />
+      <div style={{ padding: 32 }}>
+        <h1>ItStepProject 🚀</h1>
+        <p>
+          <a href="/signup" onClick={(e) => { e.preventDefault(); go('/signup'); }}>SignUp</a> ·{' '}
+          <a href="/universities" onClick={(e) => { e.preventDefault(); go('/universities'); }}>Universities</a> ·{' '}
+          <a href="/counselor" onClick={(e) => { e.preventDefault(); go('/counselor'); }}>AI Counselor</a> ·{' '}
+          <a href="/activity-analysis" onClick={(e) => { e.preventDefault(); go('/activity-analysis'); }}>Activity Analysis</a>
+        </p>
+      </div>
+    </div>
+  );
 }
