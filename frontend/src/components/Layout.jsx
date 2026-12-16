@@ -41,7 +41,11 @@ export default function Layout({
         <div className="premium-card">
           <h4>Go Premium</h4>
           <p>AI Counselor, Compare і детальний аналіз</p>
-          <button type="button" className="premium-btn">
+          <button
+            type="button"
+            className="premium-btn"
+            onClick={() => onNavigate?.('/premium')}
+          >
             Upgrade
           </button>
         </div>
