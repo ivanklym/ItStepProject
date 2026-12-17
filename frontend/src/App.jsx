@@ -3,6 +3,7 @@ import { ROUTES } from './routes';
 import SignUp from './SignUp/SignUp';
 import SignIn from './SignIn/SignIn';
 import Onboarding from './pages/Onboarding';
+import ActivityAnalysis from './pages/ActivityAnalysis';
 import Dashboard from './pages/Dashboard';
 
 // Router-aware wrapper: the Onboarding page itself stays router-free.
@@ -18,6 +19,7 @@ function App() {
       <Route path={ROUTES.signUp} element={<SignUp />} />
       <Route path={ROUTES.signIn} element={<SignIn />} />
       <Route path={ROUTES.onboarding} element={<OnboardingPage />} />
+      <Route path={ROUTES.activityAnalysis} element={<ActivityAnalysis />} />
       <Route path={ROUTES.dashboard} element={<Dashboard />} />
       <Route path="*" element={<Navigate to={ROUTES.signUp} replace />} />
     </Routes>

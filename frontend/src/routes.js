@@ -3,5 +3,6 @@ export const ROUTES = {
   signUp: '/signup',
   signIn: '/signin',
   onboarding: '/onboarding',
+  activityAnalysis: '/activity-analysis',
   dashboard: '/dashboard',
 };

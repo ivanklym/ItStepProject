@@ -3,13 +3,13 @@ import Brand from '../Brand/Brand';
 import DashboardNav from '../DashboardNav/DashboardNav';
 import styles from './Sidebar.module.css';
 
-const Sidebar = ({ onSelect, onUpgrade }) => (
+const Sidebar = ({ onSelect, onUpgrade, activeId }) => (
   <aside className={styles.sidebar}>
     <Brand className={styles.brandSpacing} />
 
     <nav className={styles.nav} aria-label="Dashboard navigation">
       <ul className={styles.navList}>
-        <DashboardNav onSelect={onSelect} />
+        <DashboardNav onSelect={onSelect} activeId={activeId} />
       </ul>
     </nav>
 
